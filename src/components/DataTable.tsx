@@ -22,7 +22,7 @@ interface Props {
   basis: Basis;
 }
 
-const XLSX_URL = `./${encodeURIComponent('outsoucrd apple sheet.xlsx')}`;
+const XLSX_URL = `./${encodeURIComponent('outsourced-apple-sheet.xlsx')}`;
 
 export function DataTable({ holdings, selectedId, onSelect, basis }: Props) {
   const [sort, setSort] = useState<{ key: Key; dir: 1 | -1 }>({ key: 'releaseDate', dir: 1 });

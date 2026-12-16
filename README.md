@@ -77,7 +77,7 @@ To update the downloadable Excel workbook with the current AAPL price:
 uv run --no-project --with openpyxl python update_sheet.py
 ```
 
-It updates `outsoucrd apple sheet.xlsx` in the repository root and in `public/`, and also saves a copy to your `~/Downloads` folder.
+It updates `outsourced-apple-sheet.xlsx` in the repository root and in `public/`, and also saves a copy to your `~/Downloads` folder.
 
 ## Project structure
 

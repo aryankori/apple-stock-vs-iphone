@@ -14,9 +14,9 @@ import openpyxl
 from openpyxl.styles import Font, PatternFill, Alignment, Border, Side
 from openpyxl.utils import get_column_letter
 
-DOWNLOAD_PATH = os.path.expanduser(os.path.join("~", "Downloads", "outsoucrd apple sheet.xlsx"))
-LOCAL_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "outsoucrd apple sheet.xlsx"))
-PUBLIC_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "public", "outsoucrd apple sheet.xlsx"))
+DOWNLOAD_PATH = os.path.expanduser(os.path.join("~", "Downloads", "outsourced-apple-sheet.xlsx"))
+LOCAL_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "outsourced-apple-sheet.xlsx"))
+PUBLIC_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "public", "outsourced-apple-sheet.xlsx"))
 
 # Historical launch dataset (Model, Release Date YYYY-MM-DD, MSRP USD, Historical Stock Price USD)
 IPHONE_DATASET = [

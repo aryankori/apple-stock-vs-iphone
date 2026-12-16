@@ -36,7 +36,7 @@ def test_mathematical_consistency():
     print("Mathematical Invariants: PASS")
 
 def test_workbook_integrity():
-    wb_path = os.path.join(os.path.dirname(__file__), "outsoucrd apple sheet.xlsx")
+    wb_path = os.path.join(os.path.dirname(__file__), "outsourced-apple-sheet.xlsx")
     assert os.path.exists(wb_path), f"Workbook missing at {wb_path}"
     wb = openpyxl.load_workbook(wb_path, data_only=False)
     ws = wb.active
